@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+# intermediates from the generators (about 2 GB): concepts, raw models, rigs, raw audio
+gen/
+concepts/
+# try-out builds
+test.html
+# job files that carry links to generated files on the generator's own storage
+tools/rigs.json
+tools/models.json
+tools/test3d.json
+tools/marine.json
+tools/fries.json
+tools/rigtest.json

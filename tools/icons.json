@@ -1,0 +1,222 @@
+[
+ {
+  "name": "i_rapid",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a spinning metal turbine ring with three fast-forward chevrons across it and speed streaks. Painted with bold simple shapes and strong rim light, glowing hot amber against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_caliber",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: one large armour-piercing bullet standing upright. Painted with bold simple shapes and strong rim light, glowing hot amber against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_split",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: three bullets fanning out from a single muzzle. Painted with bold simple shapes and strong rim light, glowing hot amber against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_pierce",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a bullet punching straight through two steel plates. Painted with bold simple shapes and strong rim light, glowing hot amber against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_incend",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a bullet wreathed in fire. Painted with bold simple shapes and strong rim light, glowing orange flame against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_frag",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a fragmentation grenade bursting into shards. Painted with bold simple shapes and strong rim light, glowing orange against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_arc",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a tesla coil throwing forked lightning. Painted with bold simple shapes and strong rim light, glowing electric blue against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_lance",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a beam of light striking straight down from orbit onto the ground. Painted with bold simple shapes and strong rim light, glowing white-blue against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_nova",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a circular shockwave ring expanding from a bright centre. Painted with bold simple shapes and strong rim light, glowing electric blue against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_plating",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: layered armour plates forming a shield. Painted with bold simple shapes and strong rim light, glowing pale green against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_repair",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a cross made of tiny repair particles mending a cracked plate. Painted with bold simple shapes and strong rim light, glowing pale green against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_servo",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: an armoured boot with speed thrusters firing. Painted with bold simple shapes and strong rim light, glowing pale green against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_magnet",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a horseshoe magnet pulling in glowing shards. Painted with bold simple shapes and strong rim light, glowing cyan against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_crit",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a targeting reticle locked on a bright centre point. Painted with bold simple shapes and strong rim light, glowing red-orange against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_dash",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: an armoured figure dashing sideways leaving a streak. Painted with bold simple shapes and strong rim light, glowing cyan against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_magazine",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a long curved ammunition clip, seen side-on. Painted with bold simple shapes and strong rim light, glowing hot amber against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_cell",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a crystalline energy core. Painted with bold simple shapes and strong rim light, glowing cyan against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_med",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a medical gel canister marked with a cross. Painted with bold simple shapes and strong rim light, glowing green against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_over",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: an overcharged power cell crackling with energy. Painted with bold simple shapes and strong rim light, glowing amber against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "i_relic",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Square video game skill icon for the interface of a premium dark sci-fi action RPG: a strange alien relic artefact. Painted with bold simple shapes and strong rim light, glowing violet against a near-black background, inside a thin bevelled gunmetal square frame. Centred, one clear silhouette, highly readable at very small size. No text, no letters, no numbers.",
+   "image_size": "square_hd",
+   "quality": "medium",
+   "output_format": "png",
+   "num_images": 1
+  }
+ }
+]

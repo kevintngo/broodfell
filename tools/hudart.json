@@ -1,0 +1,56 @@
+[
+ {
+  "name": "h_bar",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Game interface art: one wide horizontal action-bar panel for a premium dark sci-fi military action game HUD, seen perfectly straight-on. Dark brushed gunmetal with crisp bevelled edges, angled cut corners, a few rivets, thin worn amber hazard accents near both ends, and one long recessed darker tray running across the middle. Completely empty: no icons, no buttons, no text, no symbols. Subtle wear, soft even lighting, high-end game UI art. The panel fills the whole width of the image. Transparent background.",
+   "image_size": {
+    "width": 1536,
+    "height": 512
+   },
+   "quality": "high",
+   "background": "transparent",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "h_ring",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Game interface art: one thick circular bezel ring for a premium dark sci-fi military action game HUD, seen perfectly straight-on. Heavy dark gunmetal ring with crisp bevels, eight small bolts, fine engraved tick marks around the inner edge and four small amber indicator lights. The centre of the ring is completely empty and see-through. No text, no symbols. Soft even lighting, high-end game UI art. The ring fills the image. Transparent background.",
+   "image_size": "square_hd",
+   "quality": "high",
+   "background": "transparent",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "h_plate",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Game interface art: one empty rectangular panel frame for a premium dark sci-fi military action game HUD, seen perfectly straight-on. A thin dark gunmetal border with crisp bevels and angled cut corners, small amber accent notches at two corners, and a plain smooth near-black smoked-glass centre. Completely empty: no icons, no text, no symbols. Soft even lighting, high-end game UI art. The frame fills the whole image. Transparent background.",
+   "image_size": {
+    "width": 1024,
+    "height": 768
+   },
+   "quality": "high",
+   "background": "transparent",
+   "output_format": "png",
+   "num_images": 1
+  }
+ },
+ {
+  "name": "h_badge",
+  "endpoint": "openai/gpt-image-2.6/sunburst/text-to-image",
+  "input": {
+   "prompt": "Game interface art: one hexagonal rank badge for a premium dark sci-fi military action game HUD, seen perfectly straight-on. A dark gunmetal hexagon frame with crisp bevels and a thin amber inner line, with a plain near-black centre. Completely empty: no number, no text, no symbols. Soft even lighting, high-end game UI art. Transparent background.",
+   "image_size": "square_hd",
+   "quality": "high",
+   "background": "transparent",
+   "output_format": "png",
+   "num_images": 1
+  }
+ }
+]
